@@ -22,9 +22,9 @@
 set -euo pipefail
 
 # ======================= CONFIGURABLE PATHS ==================================
-PROJECT_ROOT="~/Documents/result"
-GITHUB_DIR="~/Documents/github"
-TOOLS_DIR="~/Documents/tools/code_understand_script1.1.5"
+PROJECT_ROOT="$HOME/Documents/result"
+GITHUB_DIR="$HOME/Documents/github"
+TOOLS_DIR="$HOME/Documents/tools/code_understand_script1.1.5"
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 # =============================================================================
 
